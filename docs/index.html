@@ -1,0 +1,134 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; base-uri 'self'; img-src 'self' data:; style-src 'self'; script-src 'self'; font-src 'self'; form-action 'self'">
+<title>Gadget repair job-ticket and device intake app for phone and laptop repair shops · Open MSME</title>
+<meta name="description" content="Free offline Android and iOS app for mobile-phone, laptop and electronics repair shops: signed device intake with IMEI check, condition photos and passcode, estimate-to-approval tracking, ready-for-pickup messages with warranty terms, and an unclaimed-device and e-waste register.">
+<meta name="color-scheme" content="light dark">
+<meta property="og:title" content="Gadget repair job-ticket and device intake app">
+<meta property="og:description" content="Record the device's condition, IMEI and passcode at the counter, get it signed, and track the job from estimate to approval to pickup. No account, no cloud.">
+<meta property="og:type" content="website">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="assets/style.css">
+<link rel="stylesheet" href="assets/accent.css">
+<script src="assets/theme-init.js"></script>
+</head>
+<body>
+<header class="topbar">
+  <div class="wrap">
+    <a class="brand" href="./">
+      <span class="dot"></span>
+      <b>Open MSME</b>
+      <span class="tag">repair job tickets</span>
+    </a>
+    <span class="sp"></span>
+    <a class="home" href="https://sreenivas-sadhu-prabhakara.github.io/openmsme/">All tools</a>
+    <button class="themer" data-themer type="button">Theme</button>
+  </div>
+</header>
+
+<main>
+  <section class="hero">
+    <div class="wrap">
+      <div class="eyebrow">Field service &amp; repair · India + Philippines</div>
+      <h1>Gadget repair job-ticket and device intake app</h1>
+      <p class="lede">&ldquo;It wasn&rsquo;t scratched when I gave it to you.&rdquo; &ldquo;You said &#8377;1,500.&rdquo; &ldquo;Where is my phone?&rdquo; Most counter disputes come down to what nobody wrote down. Repair Desk writes it down at intake, gets it signed, and keeps every step until the device goes back out.</p>
+      <div class="who">
+        <span class="pill">Mobile-phone, laptop and electronics repair shops</span>
+        <span class="pill reg">On-device only</span>
+        <span class="pill reg">E-Waste (Management) Rules, 2022</span>
+      </div>
+    </div>
+  </section>
+
+  <div class="wrap">
+    <section class="card">
+      <div class="prose">
+        <h2>What it does</h2>
+        <p><strong>Device intake.</strong> At the counter the app records the customer and phone number, the device and its <strong>IMEI</strong> (checked against its Luhn check digit, so a mistyped digit is caught before the customer leaves) or serial number, the fault in the customer&rsquo;s words, the <strong>condition</strong> &mdash; power, cracks, scratches, dents, liquid signs, swollen battery, missing screws &mdash; the accessories received, and <strong>condition photos</strong> taken with the phone&rsquo;s camera.</p>
+        <p><strong>Passcode or pattern.</strong> PIN, password or unlock pattern, or &ldquo;customer did not share it&rdquo;. A pattern is entered on a 3&times;3 pad, and dots a straight line passes over are added the way the phone adds them, so the technician&rsquo;s first try works. The passcode is hidden on screen, never printed or messaged, and <strong>erased automatically</strong> when the ticket closes.</p>
+        <p><strong>Signed intake receipt.</strong> The customer is told about data loss, ticks the box, and signs on the screen with a finger. Only then does the job become ticket <code>JT-0001</code>, and from then on the intake cannot be edited &mdash; later facts are added to the history, never written over what was signed. The receipt (condition, identity, inspection fee, terms, signature date) goes to the customer through WhatsApp, SMS or a printer.</p>
+        <p><strong>Estimate &rarr; approval &rarr; parts &rarr; ready.</strong> Give an estimate, send the request, record how the customer approved (in person, call, WhatsApp, SMS). Order parts, start the repair, mark it ready. The money rules are enforced: the final charge can never exceed what the customer approved, raising an estimate after approval sends it back for approval, and an unrepaired device can be charged at most the inspection fee signed for at intake.</p>
+        <p><strong>Ready for pickup.</strong> One tap writes the message &mdash; amount due, your repair-warranty days and terms, the receipt number, your collection policy &mdash; for you to send from your own WhatsApp or SMS. At hand-over the balance must be settled, any advance above the charge is refunded, and the customer signs for the device. The warranty end date is then fixed and can be looked up later by IMEI or serial.</p>
+        <p><strong>Unclaimed devices and e-waste.</strong> Devices left on the shelf past your own limit show as unclaimed, and the reminder names the date. A ticket can be closed as unclaimed only after your written disposal period <em>and</em> the number of notices you set; it then moves to an <strong>e-waste register</strong> with replaced parts, and you record the hand-over to a recycler or collection agent with their registration number.</p>
+
+        <h2>Who it&rsquo;s for</h2>
+        <p>Mobile-phone, laptop and electronics repair counters in India and the Philippines &mdash; one or two people, a queue, and a paper slip or a notebook today. Everything runs on one phone or tablet at the counter: no account, no server, works without signal.</p>
+
+        <h2>Worked example</h2>
+        <p>Ramesh hands over a Redmi Note 12 with a flickering screen. Your settings: 30-day repair warranty, unclaimed after 30 days, disposal allowed after 90 days and 2 notices.</p>
+        <table class="breakdown">
+          <thead><tr><th>Step</th><th>What the app records</th><th class="num">Balance</th></tr></thead>
+          <tbody>
+            <tr><td>Intake, 10 Mar</td><td>IMEI 490154203237518 (check digit OK), screen scratched, powers on, charger + case, PIN held, inspection fee &#8377;200, signed &rarr; <code>JT-0001</code></td><td class="num">&#8377;200</td></tr>
+            <tr><td>Advance</td><td>&#8377;500 paid at the counter</td><td class="num">-&#8377;300</td></tr>
+            <tr><td>Estimate</td><td>Display &#8377;1,800, approved on WhatsApp</td><td class="num">&#8377;1,300</td></tr>
+            <tr><td>Revision</td><td>Board fault too: raised to &#8377;2,400 &rarr; back to <em>Awaiting approval</em>; approved by call</td><td class="num">&#8377;1,900</td></tr>
+            <tr><td>Ready, 14 Mar</td><td>Repaired, final charge &#8377;2,400 (a higher figure is refused); pickup message sent with 30-day warranty terms</td><td class="num">&#8377;1,900</td></tr>
+            <tr class="total"><td>Pickup, 15 Mar</td><td>&#8377;1,900 collected, customer signs, PIN erased, warranty to 14 Apr</td><td class="num">&#8377;0</td></tr>
+          </tbody>
+        </table>
+        <p>Had Ramesh declined the estimate, the device could only go back unrepaired, for no more than the &#8377;200 he signed for, and the &#8377;300 left over from his advance would be refunded at hand-over.</p>
+
+        <h2>Rules it works with</h2>
+        <table class="breakdown">
+          <thead><tr><th>Rule</th><th>What the app does about it</th></tr></thead>
+          <tbody>
+            <tr><td>E-Waste (Management) Rules, 2022 (India)</td><td>Keeps a register of abandoned devices and replaced parts, and records who each was handed to and their registration number as given. It does not verify registrations &mdash; check current rules for your role.</td></tr>
+            <tr><td>RA 6969 and DENR hazardous-waste rules (Philippines)</td><td>The same register, for handing e-waste to an accredited channel. Check current rules.</td></tr>
+            <tr><td>IMEI check digit (Luhn)</td><td>Rejects a 15-digit IMEI whose last digit does not match; accepts a 16-digit IMEISV without a check.</td></tr>
+            <tr><td>Your own shop policy</td><td>Warranty days and terms, unclaimed and disposal periods, notices before disposal, intake terms &mdash; all editable, printed on the receipt and messages.</td></tr>
+          </tbody>
+        </table>
+
+        <h2>Build &amp; run</h2>
+        <p>Flutter 3.44 or newer. Connect a phone or start an emulator:</p>
+<pre><code>git clone https://github.com/Sreenivas-Sadhu-Prabhakara/gadget-repair-job-ticket-device-intake.git
+cd gadget-repair-job-ticket-device-intake
+
+flutter pub get
+flutter run                 # on a connected phone or emulator
+
+flutter test                # workflow, money, IMEI, pattern, message and export rules
+flutter analyze
+
+flutter build apk --release # Android
+flutter build ios --release # iOS, on a Mac with Xcode</code></pre>
+
+        <h2>What it stores</h2>
+        <p>One JSON document in the app&rsquo;s own storage, and the condition photos in the app&rsquo;s own folder. No account, no server, no sync, no analytics, no network calls. Messages and CSV exports are handed to your own apps through the phone&rsquo;s share sheet; the app sends nothing itself.</p>
+      </div>
+
+      <h2>Features</h2>
+      <div class="featgrid">
+        <div class="feat"><h3>Checked IMEI</h3><p>Luhn check digit at the counter, so the ticket names the right device. Serial number for laptops and dead phones.</p></div>
+        <div class="feat"><h3>Condition on record</h3><p>Ten common damage marks, power state, notes, accessories and camera photos, signed by the customer.</p></div>
+        <div class="feat"><h3>Passcode handled with care</h3><p>Hidden on screen, never on a receipt, erased at pickup or disposal, or earlier with one tap.</p></div>
+        <div class="feat"><h3>No surprise bills</h3><p>Charges are capped at the approved estimate, or the signed inspection fee if not repaired.</p></div>
+        <div class="feat"><h3>Pickup messages</h3><p>Ready-for-pickup with your warranty terms, and unclaimed reminders that name the date &mdash; you send them.</p></div>
+        <div class="feat"><h3>Signed hand-over</h3><p>Balance settled, advance refunded, customer signs; the warranty end date is fixed and searchable.</p></div>
+        <div class="feat"><h3>Unclaimed shelf</h3><p>Days waiting and notices sent on every ready device; disposal only after your policy is met.</p></div>
+        <div class="feat"><h3>E-waste register</h3><p>Abandoned devices and replaced parts, hand-overs to recyclers, CSV export.</p></div>
+      </div>
+
+      <div class="note">
+        <p><strong>What this app does not do.</strong> There is <strong>no cloud sync and no backup</strong>: the book lives on one phone. Export the CSV regularly. Two counters cannot share one book.</p>
+        <p>It does <strong>not check an IMEI against any blacklist or stolen-device register</strong> (such as India&rsquo;s CEIR), and does not verify a recycler&rsquo;s registration. It does not decide what local law lets you do with an abandoned device &mdash; the disposal period is your policy, and you should check it against the law where you trade.</p>
+        <p>It <strong>never sends a message</strong> and has no SMS permission. It does not issue GST or VAT invoices, keep parts stock, or handle more than one shop. The interface is in English. A signature on a phone screen is a record of acknowledgement; whether it carries legal weight in a dispute is not something this app can promise.</p>
+      </div>
+    </section>
+  </div>
+</main>
+
+<footer class="foot">
+  <div class="wrap">
+    <span>Open MSME · open-source tool for MSMEs in India &amp; the Philippines · MIT</span>
+    <span><a href="https://sreenivas-sadhu-prabhakara.github.io/openmsme/">All tools</a></span>
+  </div>
+</footer>
+
+<script src="assets/ui.js"></script>
+</body>
+</html>
